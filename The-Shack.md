@@ -14,4 +14,4 @@ Our fundamental ideas at The Shack can be broken down as follows:
 * Use its resources to contribute to substantial developments in research, experimental science, and curricular enhancement for students.
 * Promote the development of an active entrepreneurial culture.
 
-Welcome!
+We hope you enjoy The Shack!
