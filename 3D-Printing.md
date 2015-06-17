@@ -31,7 +31,7 @@ Every line is prefaced with either an M or G command. It is followed by a number
 
 *	G90 and G91 set the positioning method. It is usually specified once at the beginning of the G-code and all the following lines will be run in that mode.
 
-		G90 sets positioning to absolute. All the coordinates will be relative to the zero positions of all axis. 
+\	G90 sets positioning to absolute. All the coordinates will be relative to the zero positions of all axis. 
 (ex.			will move the extruder 3.00mm from the X=0.00mm position)
 
 
