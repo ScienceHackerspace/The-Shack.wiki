@@ -31,7 +31,7 @@ Every line is prefaced with either an M or G command. It is followed by a number
 
 *	G90 and G91 set the positioning method. It is usually specified once at the beginning of the G-code and all the following lines will be run in that mode.
 
-\	G90 sets positioning to absolute. All the coordinates will be relative to the zero positions of all axis. 
+G90 sets positioning to absolute. All the coordinates will be relative to the zero positions of all axis. 
 (ex.			will move the extruder 3.00mm from the X=0.00mm position)
 
 
@@ -45,11 +45,14 @@ Every line is prefaced with either an M or G command. It is followed by a number
 ***
 
 ##	Rostock Max v2 (Crimson Typhoon)
-This machine is a spectacle to watch print. It has 3 arms attached to 3 towers which control the position of the extruder. 
-Print Volume		X/Y Radius = 140mm	Max Z = 375mm
-Filament Diameter	1.75mm 
-Software	Matter Control
-	
+This machine is a spectacle to watch print. It has 3 arms attached to 3 towers which control the position of the extruder. It prints in a cylindrical pattern due to the unique design of the printer. 
+
+
+|     Specs    | |
+| ------------- |:-------------:| 
+| Print Volume     | X/Y Radius = 140mm	Max Z = 375mm |
+| Filament Diameter     | 1.75mm      |
+| Software| Matter Control     |
 ***	
 
 ##	Machina Mk1 (Gipsy Danger)
