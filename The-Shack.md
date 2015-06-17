@@ -1,4 +1,4 @@
-Welcome to The Shack Wiki!
+#Welcome to The Shack Wiki!
 
 The Shack is the University of Alberta's maker-space. The name comes from a combination of the words 'science' and 'hackerspace' into 'Shack'. It was established in 2015 by the Department of Physics with the intent of giving undergraduate students the opportunity to gain hands-on experience in a multidisciplinary environment to enhance their learning. The Shack is home to a myriad of 3D printers, milling machines, computers and electronics, and do it yourself knowledge accessible by peer-to-peer teaching. 
 
