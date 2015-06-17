@@ -27,20 +27,20 @@ G-code is the language used by 3D printers, milling machines, lathes, etc. It te
 
 Every line is prefaced with either an M or G command. It is followed by a number which specifies an operation. You can look up all the M and G commands here: http://reprap.org/wiki/G-code. The other common letter addresses that may be useful to know are X, Y, Z, F, and E. Here some common commands and letter addresses are explained.
 
-•	X,Y,Z control the position of the extruder. 
+*	X,Y,Z control the position of the extruder. 
 
-•	G90 and G91 set the positioning method. It is usually specified once at the beginning of the G-code and all the following lines will be run in that mode.
+*	G90 and G91 set the positioning method. It is usually specified once at the beginning of the G-code and all the following lines will be run in that mode.
 
-\        	G90 sets positioning to absolute. All the coordinates will be relative to the zero positions of all axis. 
+		G90 sets positioning to absolute. All the coordinates will be relative to the zero positions of all axis. 
 (ex.			will move the extruder 3.00mm from the X=0.00mm position)
 
 
-\        	G91 sets positioning to relative. All the coordinates are now relative to the current position of the extruder.
+		G91 sets positioning to relative. All the coordinates are now relative to the current position of the extruder.
 (ex.			will move the extruder 3.00mm in the x-direction)
 
 
-•	F controls the flow rate of the extruder. The units will be in inch/min or mm/min
-•	E controls the extruder position, or how much material will be extruded. 
+*	F controls the flow rate of the extruder. The units will be in inch/min or mm/min
+*	E controls the extruder position, or how much material will be extruded. 
 
 ***
 
