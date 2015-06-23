@@ -1,1 +1,0 @@
-Here is a database for Shack projects.

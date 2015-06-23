@@ -1,0 +1,1 @@
+Objective: Design a rocket to be 3D printed for use with a given motor.
