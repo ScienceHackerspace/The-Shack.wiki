@@ -2,6 +2,8 @@
 
 **Design:** Inspired by a given rocket design kit, as pictured in Figure 1. Created in the design software Autodesk Inventor, in pieces. Each piece will be featured below.
 
-**Base:** 
+**Base:** Designed largely from two pieces. The first (the base) was a hollow cylinder. To make this, a circle was drawn and extruded, and then two concentric circles, each smaller than the next, were drawn on the top (circular) face of the new cylinder. The smallest circle was cut away, and the middle one was extruded upward and its edge was filleted. The result is as pictured below in Figure 2. For the fins, the origin planes were used for drawing, with the completed base centered within them. The fin shape was drawn using lines. It was then asymmetrically extruded (regular extrusion would have only pulled it outward, leaving the fins asymmetric about the base) such that it became symmetric about the base's centre. This was repeated four times. Below, you can see a rough design (Figure 3) of what one of the fins looked like. After this was completed, the base was complete. You can see a picture of it below in Figure 4. 
+
+
 
   
