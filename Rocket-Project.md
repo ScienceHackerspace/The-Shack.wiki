@@ -11,3 +11,5 @@ Nose Cone: Designed in two parts. First, the cone shape of the nose was made. To
 Design Prototype: The model was made in an Autodesk Inventor Assembly, to ensure the parts would mesh. It is pictured in Figure 8.
 
 **The Printing Process:** Each of the three core pieces was printed on  
+
+**Figures:**
