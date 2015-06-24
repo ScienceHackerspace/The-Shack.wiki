@@ -9,4 +9,7 @@
 **Motor Shaft:** Same as shaft (see above), but smaller in length. See Figure 6. This part is optional - it was only designed in the case that it might be needed later.
 
 **Nose Cone:** Designed in two parts. First, the cone shape of the nose was made. To do so, two lines were drawn at a right angle to one another. Then, a spline was created to connect the open end of each of the two lines, making a curve between them. This created a 2-D slice of a cone. This 2-D shape was then revolved to make the full nose cone. On the bottom circular face of the cone, a circle was drawn and then extruded outward. Its edge was filleted, creating a joint with which it could connect to the shaft. This completed the nose cone. It is depicted in Figure 7. 
-  
+
+**Design Prototype:** The model was made in an Autodesk Inventor Assembly, to ensure the parts would mesh. It is pictured in Figure 8.
+
+**The Printing Process:** Each of the three core pieces was printed on  
