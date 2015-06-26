@@ -6,9 +6,9 @@ Base: Designed largely from three pieces. The first (the base) was a hollow cyli
 
 Shaft: A simple design. A circle was drawn and then extruded into a cylinder. A slightly smaller circle was then drawn on the top face of the cylinder, and was then cut through the design to hollow the cylinder. This completed the shaft, and allowed it to attach to the base. The shaft design can be seen in Figure 5.
 
-Nose Cone: Designed in two parts. First, the cone shape of the nose was made. To do so, two lines were drawn at a right angle to one another. Then, a spline was created to connect the open end of each of the two lines, making a curve between them. This created a 2-D slice of a cone. This 2-D shape was then revolved to make the full nose cone. On the bottom circular face of the cone, a circle was drawn and then extruded outward. Its edge was filleted, creating a joint with which it could connect to the shaft. After the design was completed, a small circle was drawn on the filleted edge of the nose cone. It was then extruded through the cone to make a hole, through which a parachute can attach. This completed the nose cone. It is depicted in Figure 7. 
+Nose Cone: Designed in two parts. First, the cone shape of the nose was made. To do so, two lines were drawn at a right angle to one another. Then, a spline was created to connect the open end of each of the two lines, making a curve between them. This created a 2-D slice of a cone. This 2-D shape was then revolved to make the full nose cone. On the bottom circular face of the cone, a circle was drawn and then extruded outward. Its edge was filleted, creating a joint with which it could connect to the shaft. After the design was completed, a small circle was drawn on the filleted edge of the nose cone. It was then extruded through the cone to make a hole, through which a parachute can attach. This completed the nose cone. It is depicted in Figure 6. 
 
-Design Prototype: The model was made in an Autodesk Inventor Assembly, to ensure the parts would mesh. It is pictured in Figure 8.
+Design Prototype: The model was made in an Autodesk Inventor Assembly, to ensure the parts would mesh. It is pictured in Figure 7.
 
 **The Printing Process:** Each of the three core pieces was printed on  
 
@@ -17,3 +17,5 @@ Design Prototype: The model was made in an Autodesk Inventor Assembly, to ensure
 Figure 0:
 
 Figure 1: ![](https://github.com/ScienceHackerspace/The-Shack/blob/master/Projects/P_20150623_140244.jpg?raw=true)
+
+Figure 6: ![](https://github.com/ScienceHackerspace/The-Shack/blob/master/Projects/P_20150626_095830.jpg?raw=true)
