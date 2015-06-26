@@ -18,4 +18,6 @@ Figure 0: ![](https://github.com/ScienceHackerspace/The-Shack/blob/master/Projec
 
 Figure 1: ![](https://github.com/ScienceHackerspace/The-Shack/blob/master/Projects/P_20150623_140244.jpg?raw=true)
 
+Figure 4: ![](https://github.com/ScienceHackerspace/The-Shack/blob/master/Projects/P_20150626_111433.jpg?raw=true)
+
 Figure 6: ![](https://github.com/ScienceHackerspace/The-Shack/blob/master/Projects/P_20150626_095830.jpg?raw=true)
