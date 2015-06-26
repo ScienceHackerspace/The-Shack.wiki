@@ -12,4 +12,6 @@ Design Prototype: The model was made in an Autodesk Inventor Assembly, to ensure
 
 **The Printing Process:** Each of the three core pieces was printed on  
 
-**Figures:**
+**Figures**
+
+Figure 1: ![](https://mail.google.com/mail/u/0/?ui=2&ik=324e37eb42&view=fimg&th=14e30cf55a38a716&attid=0.5&disp=inline&realattid=1505060894232922720-local4&safe=1&attbid=ANGjdJ_zP-EKkSLRjLK8dVFqyoCW2yUrdYEVAF7H1jzNkw5kNsJi1S5gSDjTt1P84QUVbq3K5l8t7eotWqaGkWv7tfEzZt1ahN_okrmMK_PtI0h1UCCU6RZM-dxs28w&ats=1435338591568&rm=14e30cf55a38a716&zw&sz=w1896-h979)
