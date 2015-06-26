@@ -10,7 +10,15 @@ Nose Cone: Designed in two parts. First, the cone shape of the nose was made. To
 
 Design Prototype: The model was made in an Autodesk Inventor Assembly, to ensure the parts would mesh. It is pictured in Figure 7.
 
-**The Printing Process:** Each of the three core pieces was printed on  
+**The Printing Process**
+
+The Base: The base was printed in red 1.75mm PLA filament on a Rostock Max v2 3D printer.
+
+In progress: ![](https://github.com/ScienceHackerspace/The-Shack/blob/master/Projects/P_20150625_120036.jpg?raw=true)
+
+Complete: ![](https://github.com/ScienceHackerspace/The-Shack/blob/master/Projects/P_20150625_121819.jpg?raw=true)
+
+The Shaft: The shaft was printed in white 1.75mm PLA filament on a Rostock Max v2 3D printer.
 
 **Figures**
 
