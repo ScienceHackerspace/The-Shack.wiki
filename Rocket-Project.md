@@ -20,8 +20,12 @@ Figure 1: ![](https://github.com/ScienceHackerspace/The-Shack/blob/master/Projec
 
 Figure 2: ![](https://github.com/ScienceHackerspace/The-Shack/blob/master/Projects/P_20150623_140353.jpg?raw=true)
 
+Figure 3: ![](https://github.com/ScienceHackerspace/The-Shack/blob/master/Projects/P_20150623_140259.jpg?raw=true)
+
 Figure 4: ![](https://github.com/ScienceHackerspace/The-Shack/blob/master/Projects/P_20150626_111433.jpg?raw=true)
 
 Figure 5: ![](https://github.com/ScienceHackerspace/The-Shack/blob/master/Projects/P_20150626_111507.jpg?raw=true)
 
 Figure 6: ![](https://github.com/ScienceHackerspace/The-Shack/blob/master/Projects/P_20150626_095830.jpg?raw=true)
+
+Figure 7: ![](https://github.com/ScienceHackerspace/The-Shack/blob/master/Projects/rocket.PNG?raw=true)
