@@ -14,4 +14,4 @@ Design Prototype: The model was made in an Autodesk Inventor Assembly, to ensure
 
 **Figures**
 
-Figure 1: ![](https://mail.google.com/mail/u/0/?ui=2&ik=324e37eb42&view=fimg&th=14e30e013af878b3&attid=0.3&disp=inline&realattid=1505062052504272896-local2&safe=1&attbid=ANGjdJ9J169NKyUJMblhYK3MlSKvkJUBtJCt_BIgasW7N8LMnAPjvAj-VZ_61qEeGtdf2T0eJL1G-zcHuN2lCKT03ess5bnE1fBff5ubgqiFN_IbxsLoSqCUw8J7bb8&ats=1435339145363&rm=14e30e013af878b3&zw&sz=w1896-h935)
+Figure 0:
