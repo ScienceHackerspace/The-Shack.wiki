@@ -14,7 +14,7 @@ Design Prototype: The model was made in an Autodesk Inventor Assembly, to ensure
 
 **Figures**
 
-Figure 0:
+Figure 0: ![](https://github.com/ScienceHackerspace/The-Shack/blob/master/Projects/P_20150626_111133.jpg?raw=true)
 
 Figure 1: ![](https://github.com/ScienceHackerspace/The-Shack/blob/master/Projects/P_20150623_140244.jpg?raw=true)
 
