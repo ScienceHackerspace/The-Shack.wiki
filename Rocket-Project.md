@@ -12,13 +12,23 @@ Design Prototype: The model was made in an Autodesk Inventor Assembly, to ensure
 
 **The Printing Process**
 
-The Base: The base was printed in red 1.75mm PLA filament on a Rostock Max v2 3D printer.
+**The Base:** The base was printed in red 1.75mm PLA filament on a Rostock Max v2 3D printer, using the software MatterControl and the slicing engine Matterslice.
 
 In progress: ![](https://github.com/ScienceHackerspace/The-Shack/blob/master/Projects/P_20150625_120036.jpg?raw=true)
 
 Complete: ![](https://github.com/ScienceHackerspace/The-Shack/blob/master/Projects/P_20150625_121819.jpg?raw=true)
 
-The Shaft: The shaft was printed in white 1.75mm PLA filament on a Rostock Max v2 3D printer.
+**The Shaft:** The shaft was printed in white 1.75mm PLA filament on a Rostock Max v2 3D printer, using the software MatterControl and the slicing engine Matterslice.
+
+In progress:
+
+Completed:
+
+**The Nose Cone:** The nose cone was printed in 1.75mm white PLA filament on a Machina X-Series mk2 3D printer, using the software Repetier-Host and the slicing engine Slic3r.
+
+In progress:
+
+Completed:
 
 **Figures**
 
